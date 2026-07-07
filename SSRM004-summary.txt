@@ -1,0 +1,16 @@
+SMART STUDENT RECORD SUMMARY
+
+Record ID : SSRM004
+Name      : MBIR BEN
+Contact   : 024897524
+Programme : Applied Tch
+Class     : SHS 2
+Guardian  : JOE MBIR
+Attendance: 80.0%
+Average   : 73.0
+Band      : Stable
+Action    : Maintain normal monitoring and encourage consistent revision.
+
+Code       Subject                     Score   Grade
+------------------------------------------------------
+78         ICT                            73      B+
